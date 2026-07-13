@@ -12,6 +12,10 @@ _In this [demo video](https://player.vimeo.com/video/1186371009?h=5626e4b899), S
 
 ## Running Symphony
 
+For an operator-level map of Linear dispatch, repository routing, workspaces, PR handoff, timeouts,
+and security boundaries, see
+[Symphony Architecture, Routing, and Security](docs/linear-to-codex-architecture.md).
+
 ### Requirements
 
 Symphony works best in codebases that have adopted
